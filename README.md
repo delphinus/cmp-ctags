@@ -1,5 +1,8 @@
 # cmp-ctags
 
+> [!NOTE]
+> This repository is archived and no longer maintained. Use [ctags-lsp](https://github.com/netmute/ctags-lsp) with [cmp-nvim-lsp](https://github.com/hrsh7th/cmp-nvim-lsp) instead. It indexes the whole workspace and also gives you go-to-definition and symbols, and it works with any completion plugin that talks to LSP, such as blink.cmp.
+
 [Universal Ctags][] source for [nvim-cmp][].
 
 [Universal Ctags]: https://github.com/universal-ctags/ctags
